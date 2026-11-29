@@ -1,0 +1,8 @@
+{
+  "name": "RetailPOS ERP",
+  "description": "Sistem Kasir Minimarket (POS), Persediaan Multi-UoM, dan Akuntansi Double-Entry Terpadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
